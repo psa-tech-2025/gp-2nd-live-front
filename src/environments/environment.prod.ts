@@ -1,7 +1,8 @@
 export const environment = {
   production: true,
-    apiUrl: 'https://api.myservice.digital/api',
-      projectId: 'gp-00',
+    // apiUrl: 'https://api.myservice.digital/api',
+     apiUrl: 'http://localhost:3001/api',
+      projectId: 'gp-0001',
 
         firebase: {
   apiKey: "AIzaSyB2IXjhzxDC42VOchg92_6H1wsiZvfa33U",
